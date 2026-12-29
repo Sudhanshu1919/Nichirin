@@ -96,7 +96,7 @@ GEMINI_API_KEY=your-gemini-api-key-here
 EOF
 
 # Run dev server (bind to all interfaces for external testing)
-python app.py
+python app.py   # localhost only; HOST=0.0.0.0 python app.py to expose it
 # or, if your app uses Flask CLI:
 # FLASK_APP=app.py flask run --host=0.0.0.0 --port=5000
 
