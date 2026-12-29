@@ -44,7 +44,7 @@ if genai and GEMINI_API_KEY:
         logger.exception("Failed to create genai.Client; continuing without Gemini client.")
         client = None
 
-DEFAULT_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.0-flash")
+DEFAULT_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 
 SYSTEM_PROMPT = (
     "You are \"Nichirin\" — a warm, conversational AI who speaks like a real person. "
